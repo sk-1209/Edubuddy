@@ -1,5 +1,5 @@
 # 🎓 EduBuddy AI: Adaptive Literacy & Reading Comprehension Tutor
-### An AI Agent Project for Social Impact (9th Grade Engineering Division)
+### An AI Agent Project
 
 ---
 
